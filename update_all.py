@@ -3,7 +3,6 @@ import sys
 from datetime import datetime
 
 SCRIPTS = [
-    "fetch_cgv.py",
     "fetch_lotte.py",
     "fetch_mega.py",
     "fetch_moviee.py",
