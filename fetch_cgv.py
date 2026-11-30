@@ -16,45 +16,58 @@ def main():
     results = {d: {} for d in target_days}
 
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
+        browser = p.chromium.launch(
+            headless=True,
+            args=["--disable-blink-features=AutomationControlled"],
+        )
         context = browser.new_context(
             user_agent=(
                 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                 "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
             ),
             locale="ko-KR",
+            extra_http_headers={
+                "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+            },
         )
         page = context.new_page()
 
-        # 1. 먼저 CGV 메인/예매 페이지에 접속해 정상 브라우저 쿠키·토큰 확보
-        print("CGV 페이지 접속 및 세션 초기화 중...")
-        page.goto("https://cgv.co.kr/cnm/cgvChart/showTime", wait_until="domcontentloaded", timeout=30000)
-        page.wait_for_timeout(2500)
+        print("CGV 접속 중...")
+        try:
+            page.goto("https://www.cgv.co.kr/cnm/cgvChart/showTime", wait_until="networkidle", timeout=30000)
+        except Exception as e:
+            print(f"  페이지 이동 경고: {e}")
+        page.wait_for_timeout(2000)
 
-        # 2. 확보된 브라우저 컨텍스트 안에서 API 직접 호출
         for day_str in target_days:
             for branch_name, site_no in CGV_BRANCHES.items():
                 print(f"[{day_str}] {branch_name}({site_no}) 수집 중...")
                 api_url = (
-                    f"https://cgv.co.kr/api/v1/booking/searchMovScnInfo"
+                    f"https://www.cgv.co.kr/api/v1/booking/searchMovScnInfo"
                     f"?coCd=A420&siteNo={site_no}&scnYmd={day_str}&rtctlScopCd=08"
                 )
                 try:
-                    data = page.evaluate(
-                        """async (url) => {
-                            const res = await fetch(url, {
-                                headers: { "Accept": "application/json, text/plain, */*" }
-                            });
-                            if (!res.ok) throw new Error("HTTP " + res.status);
-                            return await res.json();
-                        }""",
+                    resp = context.request.get(
                         api_url,
+                        headers={
+                            "Accept": "application/json, text/plain, */*",
+                            "Referer": "https://www.cgv.co.kr/cnm/cgvChart/showTime",
+                        },
+                        timeout=20000,
                     )
-                    results[day_str][site_no] = data
+                    print(f"  상태코드: {resp.status}")
+                    if resp.ok:
+                        data = resp.json()
+                        results[day_str][site_no] = data
+                        items = data.get("data") if isinstance(data, dict) else None
+                        print(f"  응답 항목 수: {len(items) if isinstance(items, list) else '구조확인필요'}")
+                    else:
+                        print(f"  본문 일부: {resp.text()[:150]}")
+                        results[day_str][site_no] = {}
                 except Exception as e:
                     print(f"  오류 발생 ({branch_name}): {e}")
                     results[day_str][site_no] = {}
-                time.sleep(0.4)
+                time.sleep(0.5)
 
         browser.close()
 
