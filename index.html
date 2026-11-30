@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>내 영화 상영시간표</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: #f4f6f9;
+      color: #1f2937;
+    }
+    header {
+      background: #111827;
+      color: #fff;
+      padding: 18px 24px;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 20px;
+    }
+    header p {
+      margin: 0;
+      font-size: 13px;
+      color: #9ca3af;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+    .theater-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .theater-tab {
+      border: 1px solid #d1d5db;
+      background: #fff;
+      color: #374151;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+    .theater-tab.active {
+      background: #2563eb;
+      color: #fff;
+      border-color: #2563eb;
+      font-weight: 600;
+    }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+      background: #fff;
+      padding: 14px;
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+    }
+    select {
+      padding: 8px 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 14px;
+      background: #fff;
+    }
+    .movie-card {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    }
+    .movie-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid #f3f4f6;
+      padding-bottom: 10px;
+    }
+    .movie-title {
+      font-size: 17px;
+      font-weight: 700;
+      margin: 0;
+    }
+    .movie-meta {
+      font-size: 13px;
+      color: #6b7280;
+    }
+    .showtimes {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+      gap: 10px;
+    }
+    .slot {
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 10px;
+      background: #f9fafb;
+    }
+    .slot-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .slot-time {
+      font-size: 15px;
+      font-weight: 700;
+      color: #111827;
+    }
+    .slot-end {
+      font-size: 12px;
+      color: #6b7280;
+      font-weight: 400;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .badge-dub {
+      background: #fef3c7;
+      color: #b45309;
+      border: 1px solid #fcd34d;
+    }
+    .badge-sub {
+      background: #e0e7ff;
+      color: #3730a3;
+      border: 1px solid #c7d2fe;
+    }
+    .badge-other {
+      background: #f3f4f6;
+      color: #4b5563;
+      border: 1px solid #e5e7eb;
+    }
+    .slot-hall {
+      font-size: 12px;
+      color: #374151;
+      margin-top: 6px;
+    }
+    .notice {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      color: #92400e;
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>내 영화 상영시간표</h1>
+    <p>영화관을 탭으로 고르고, 날짜와 시간대를 선택해 상영시간표를 봅니다.</p>
+  </header>
+
+  <div class="container">
+    <div id="theaterTabs" class="theater-tabs"></div>
+
+    <div class="filters">
+      <select id="dateFilter"></select>
+      <select id="timeFilter">
+        <option value="ALL">전체 시간대</option>
+        <option value="MORNING">오전 (~12:00)</option>
+        <option value="AFTERNOON">오후 (12:00~18:00)</option>
+        <option value="EVENING">저녁/심야 (18:00~)</option>
+      </select>
+    </div>
+
+    <div id="scheduleList"></div>
+  </div>
+
+  <script>
+    let allSchedules = [];
+    let selectedTheater = "";
+
+    async function init() {
+      const listEl = document.getElementById("scheduleList");
+      try {
+        const res = await fetch("./clean_schedule.json");
+        if (!res.ok) throw new Error("파일을 불러올 수 없습니다.");
+        allSchedules = await res.json();
+
+        if (!Array.isArray(allSchedules) || allSchedules.length === 0) {
+          listEl.innerHTML = `<div class="notice">clean_schedule.json에 표시할 상영 데이터가 없습니다.</div>`;
+          return;
+        }
+
+        setupDateFilter();
+        setupTheaterTabs();
+        bindEvents();
+        render();
+      } catch (err) {
+        listEl.innerHTML = `
+          <div class="notice">
+            <strong>clean_schedule.json을 자동으로 읽지 못했습니다.</strong><br/>
+            해당 폴더에서 <code>python -m http.server 8000</code>을 실행한 뒤,
+            브라우저에서 <code>http://localhost:8000</code>으로 접속해 보세요.
+          </div>`;
+      }
+    }
+
+    function setupDateFilter() {
+      const dateSelect = document.getElementById("dateFilter");
+      const dates = [...new Set(allSchedules.map(item => item.date).filter(Boolean))].sort();
+      dateSelect.innerHTML = "";
+      dates.forEach(d => {
+        const opt = document.createElement("option");
+        opt.value = d;
+        opt.textContent = d;
+        dateSelect.appendChild(opt);
+      });
+    }
+
+    function setupTheaterTabs() {
+      const tabsEl = document.getElementById("theaterTabs");
+      const theaters = [...new Set(allSchedules.map(item => item.theater).filter(Boolean))];
+      selectedTheater = theaters[0] || "";
+
+      tabsEl.innerHTML = "";
+      theaters.forEach(t => {
+        const btn = document.createElement("button");
+        btn.className = "theater-tab" + (t === selectedTheater ? " active" : "");
+        btn.textContent = t;
+        btn.onclick = () => {
+          selectedTheater = t;
+          document.querySelectorAll(".theater-tab").forEach(el => el.classList.remove("active"));
+          btn.classList.add("active");
+          render();
+        };
+        tabsEl.appendChild(btn);
+      });
+    }
+
+    function bindEvents() {
+      document.getElementById("dateFilter").addEventListener("change", render);
+      document.getElementById("timeFilter").addEventListener("change", render);
+    }
+
+    function matchTimeSlot(startStr, slotType) {
+      if (slotType === "ALL") return true;
+      const hour = parseInt((startStr || "00:00").split(":")[0], 10);
+      if (slotType === "MORNING") return hour < 12;
+      if (slotType === "AFTERNOON") return hour >= 12 && hour < 18;
+      if (slotType === "EVENING") return hour >= 18;
+      return true;
+    }
+
+    function renderVersionBadge(version) {
+      const v = (version || "").trim();
+      if (!v) return "";
+      let cls = "badge-other";
+      if (v.includes("더빙")) cls = "badge-dub";
+      else if (v.includes("자막")) cls = "badge-sub";
+      return `<span class="badge ${cls}">${v}</span>`;
+    }
+
+    function render() {
+      const listEl = document.getElementById("scheduleList");
+      const dateVal = document.getElementById("dateFilter").value;
+      const timeVal = document.getElementById("timeFilter").value;
+
+      const filtered = allSchedules.filter(item => {
+        if (dateVal && item.date !== dateVal) return false;
+        if (selectedTheater && item.theater !== selectedTheater) return false;
+        if (!matchTimeSlot(item.start, timeVal)) return false;
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = `<div class="notice">선택한 조건에 맞는 상영시간표가 없습니다.</div>`;
+        return;
+      }
+
+      const grouped = new Map();
+      filtered.forEach(item => {
+        const key = `${item.theater}__${item.movie}`;
+        if (!grouped.has(key)) {
+          grouped.set(key, {
+            theater: item.theater,
+            movie: item.movie,
+            rating: item.rating || "",
+            slots: []
+          });
+        }
+        grouped.get(key).slots.push(item);
+      });
+
+      let html = "";
+      grouped.forEach(group => {
+        group.slots.sort((a, b) => (a.start || "").localeCompare(b.start || ""));
+        const slotsHtml = group.slots.map(s => `
+          <div class="slot">
+            <div class="slot-top">
+              <div class="slot-time">${s.start} <span class="slot-end">~ ${s.end}</span></div>
+              ${renderVersionBadge(s.version)}
+            </div>
+            <div class="slot-hall">${s.hall}</div>
+          </div>
+        `).join("");
+
+        html += `
+          <div class="movie-card">
+            <div class="movie-header">
+              <h2 class="movie-title">${group.movie}</h2>
+              <div class="movie-meta">${group.theater}${group.rating ? " · " + group.rating : ""}</div>
+            </div>
+            <div class="showtimes">${slotsHtml}</div>
+          </div>
+        `;
+      });
+
+      listEl.innerHTML = html;
+    }
+
+    init();
+  </script>
+</body>
+</html>
