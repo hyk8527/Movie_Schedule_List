@@ -1,6 +1,3406 @@
 [
   {
     "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "15:00",
+    "end": "17:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "18:00",
+    "end": "20:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "21:00",
+    "end": "23:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "2관 (Laser)",
+    "start": "14:30",
+    "end": "16:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "2관 (Laser)",
+    "start": "16:30",
+    "end": "18:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "2관 (Laser)",
+    "start": "18:30",
+    "end": "20:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "2관 (Laser)",
+    "start": "20:30",
+    "end": "22:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "2관 (Laser)",
+    "start": "22:30",
+    "end": "24:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "4관 (Laser)",
+    "start": "15:30",
+    "end": "17:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "4관 (Laser)",
+    "start": "17:30",
+    "end": "19:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "4관 (Laser)",
+    "start": "19:30",
+    "end": "21:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "4관 (Laser)",
+    "start": "21:30",
+    "end": "23:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "슬픈 열대",
+    "hall": "5관 (Laser)",
+    "start": "14:00",
+    "end": "15:57",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "슬픈 열대",
+    "hall": "5관 (Laser)",
+    "start": "16:20",
+    "end": "18:17",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "슬픈 열대",
+    "hall": "5관 (Laser)",
+    "start": "18:40",
+    "end": "20:37",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "슬픈 열대",
+    "hall": "5관 (Laser)",
+    "start": "21:10",
+    "end": "23:07",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "원스",
+    "hall": "6관 (Laser)",
+    "start": "15:40",
+    "end": "17:16",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "헝거게임 50번째 추첨의 날",
+    "hall": "6관 (Laser)",
+    "start": "17:35",
+    "end": "20:23",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "인간 초거대 알고리즘-더 무비",
+    "hall": "6관 (Laser)",
+    "start": "20:40",
+    "end": "22:59",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "호루몽",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "14:35",
+    "end": "16:25",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "레이오버 호텔",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "16:45",
+    "end": "18:37",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "수능 창시자",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "18:55",
+    "end": "20:23",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "낮과 밤은 서로에게",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "20:45",
+    "end": "22:15",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "극장판 진격의 거인-자유의 날개(자막)",
+    "hall": "8관 (Laser)",
+    "start": "14:55",
+    "end": "17:06",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "폴2-데드포인트",
+    "hall": "8관 (Laser)",
+    "start": "17:25",
+    "end": "19:13",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "더 랍스터",
+    "hall": "8관 (Laser)",
+    "start": "19:35",
+    "end": "21:43",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "아름다운 초저녁달",
+    "hall": "8관 (Laser)",
+    "start": "22:00",
+    "end": "24:09",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "9관 (Laser)",
+    "start": "14:40",
+    "end": "16:39",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "9관 (Laser)",
+    "start": "17:00",
+    "end": "18:59",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "9관 (Laser)",
+    "start": "19:20",
+    "end": "21:19",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "9관 (Laser)",
+    "start": "21:40",
+    "end": "23:39",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "극장판 치이카와-인어 섬의 비밀(자막)",
+    "hall": "10관 (Laser)",
+    "start": "15:25",
+    "end": "17:14",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "미트 페어런츠 4",
+    "hall": "10관 (Laser)",
+    "start": "17:40",
+    "end": "19:35",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "극장판 치이카와-인어 섬의 비밀(자막)",
+    "hall": "10관 (Laser)",
+    "start": "20:00",
+    "end": "21:49",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "미트 페어런츠 4",
+    "hall": "10관 (Laser)",
+    "start": "22:10",
+    "end": "24:05",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "헥스-마녀왕국(더빙)",
+    "hall": "11관 (Laser)",
+    "start": "15:50",
+    "end": "17:49",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "완벽한 집",
+    "hall": "11관 (Laser)",
+    "start": "18:10",
+    "end": "19:55",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "눈 내리는 여름, 너에게",
+    "hall": "11관 (Laser)",
+    "start": "20:15",
+    "end": "21:59",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 소풍",
+    "movie": "완벽한 집",
+    "hall": "11관 (Laser)",
+    "start": "22:20",
+    "end": "24:05",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "극장판 진격의 거인-자유의 날개(자막, 4DX 2D)",
+    "hall": "4DX관",
+    "start": "14:30",
+    "end": "16:41",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "명탐정 코난-하이웨이의 타천사(더빙, 4DX 2D 익스트림)",
+    "hall": "4DX관",
+    "start": "17:00",
+    "end": "18:59",
+    "rating": "12세이상관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "극장판 진격의 거인-자유의 날개(자막, 4DX 2D)",
+    "hall": "4DX관",
+    "start": "19:20",
+    "end": "21:31",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "극장판 진격의 거인-자유의 날개(자막, 4DX 2D)",
+    "hall": "4DX관",
+    "start": "21:50",
+    "end": "24:01",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "슬픈 열대",
+    "hall": "씨네앤포레 (Laser)",
+    "start": "15:40",
+    "end": "17:37",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "슬픈 열대",
+    "hall": "씨네앤포레 (Laser)",
+    "start": "18:00",
+    "end": "19:57",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "슬픈 열대",
+    "hall": "씨네앤포레 (Laser)",
+    "start": "20:30",
+    "end": "22:27",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "미트 페어런츠 4",
+    "hall": "3관 (Laser)",
+    "start": "15:30",
+    "end": "17:25",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "극장판 진격의 거인-자유의 날개(자막)",
+    "hall": "3관 (Laser)",
+    "start": "17:50",
+    "end": "20:01",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "미트 페어런츠 4",
+    "hall": "3관 (Laser)",
+    "start": "20:30",
+    "end": "22:25",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "슬픈 열대",
+    "hall": "4관 (Laser)",
+    "start": "14:30",
+    "end": "16:27",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "슬픈 열대",
+    "hall": "4관 (Laser)",
+    "start": "16:50",
+    "end": "18:47",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "슬픈 열대",
+    "hall": "4관 (Laser)",
+    "start": "19:10",
+    "end": "21:07",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "슬픈 열대",
+    "hall": "4관 (Laser)",
+    "start": "21:30",
+    "end": "23:27",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "헥스-마녀왕국(더빙)",
+    "hall": "5관 (Laser)",
+    "start": "14:40",
+    "end": "16:39",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "5관 (Laser)",
+    "start": "17:00",
+    "end": "18:59",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "5관 (Laser)",
+    "start": "19:20",
+    "end": "21:19",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "5관 (Laser)",
+    "start": "21:40",
+    "end": "23:39",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "6관 (Laser)",
+    "start": "15:30",
+    "end": "17:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "6관 (Laser)",
+    "start": "17:30",
+    "end": "19:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "6관 (Laser)",
+    "start": "19:30",
+    "end": "21:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "6관 (Laser)",
+    "start": "21:30",
+    "end": "23:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "폴2-데드포인트",
+    "hall": "7관 (컴포트석,Laser)",
+    "start": "16:00",
+    "end": "17:48",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "극장판 치이카와-인어 섬의 비밀(자막)",
+    "hall": "7관 (컴포트석,Laser)",
+    "start": "18:10",
+    "end": "19:59",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "폴2-데드포인트",
+    "hall": "7관 (컴포트석,Laser)",
+    "start": "20:20",
+    "end": "22:08",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(SCREENX 2D)",
+    "hall": "8관[SCREENX] (리클라이너,Laser)",
+    "start": "16:30",
+    "end": "19:04",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "명탐정 코난-하이웨이의 타천사(자막, SCREENX 2D)",
+    "hall": "8관[SCREENX] (리클라이너,Laser)",
+    "start": "19:40",
+    "end": "21:39",
+    "rating": "12세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 부천",
+    "movie": "명탐정 코난-하이웨이의 타천사(자막, SCREENX 2D)",
+    "hall": "8관[SCREENX] (리클라이너,Laser)",
+    "start": "22:00",
+    "end": "23:59",
+    "rating": "12세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "15:50",
+    "end": "17:47",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "18:05",
+    "end": "20:02",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "20:20",
+    "end": "22:17",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "14:20",
+    "end": "15:59",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "16:15",
+    "end": "17:54",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "18:10",
+    "end": "19:49",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "20:05",
+    "end": "21:44",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "헥스-마녀왕국(더빙)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "15:50",
+    "end": "17:49",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "18:05",
+    "end": "20:04",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "20:20",
+    "end": "22:19",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "헝거게임 50번째 추첨의 날",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "14:45",
+    "end": "17:33",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "완벽한 집",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "17:50",
+    "end": "19:35",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "극장판 진격의 거인-자유의 날개(자막)",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "19:50",
+    "end": "22:01",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "오디세이",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "14:00",
+    "end": "17:02",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "명탐정 코난-30호 살인 사건(더빙)",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "17:20",
+    "end": "19:03",
+    "rating": "12세이상관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-11-30",
+    "theater": "CGV 광명역",
+    "movie": "헝거게임 50번째 추첨의 날",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "19:20",
+    "end": "22:08",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "09:00",
+    "end": "11:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "12:00",
+    "end": "14:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "15:00",
+    "end": "17:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "18:00",
+    "end": "20:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "21:00",
+    "end": "23:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "2관 (Laser)",
+    "start": "10:30",
+    "end": "12:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "2관 (Laser)",
+    "start": "12:30",
+    "end": "14:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "2관 (Laser)",
+    "start": "14:30",
+    "end": "16:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "2관 (Laser)",
+    "start": "16:30",
+    "end": "18:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "2관 (Laser)",
+    "start": "18:30",
+    "end": "20:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "2관 (Laser)",
+    "start": "20:30",
+    "end": "22:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "2관 (Laser)",
+    "start": "22:30",
+    "end": "24:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "4관 (Laser)",
+    "start": "09:30",
+    "end": "11:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "4관 (Laser)",
+    "start": "11:30",
+    "end": "13:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "4관 (Laser)",
+    "start": "13:30",
+    "end": "15:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "4관 (Laser)",
+    "start": "15:30",
+    "end": "17:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "4관 (Laser)",
+    "start": "17:30",
+    "end": "19:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "4관 (Laser)",
+    "start": "19:30",
+    "end": "21:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폭설",
+    "hall": "4관 (Laser)",
+    "start": "21:30",
+    "end": "23:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "슬픈 열대",
+    "hall": "5관 (Laser)",
+    "start": "09:20",
+    "end": "11:17",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "슬픈 열대",
+    "hall": "5관 (Laser)",
+    "start": "11:40",
+    "end": "13:37",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "슬픈 열대",
+    "hall": "5관 (Laser)",
+    "start": "14:00",
+    "end": "15:57",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "슬픈 열대",
+    "hall": "5관 (Laser)",
+    "start": "16:20",
+    "end": "18:17",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "슬픈 열대",
+    "hall": "5관 (Laser)",
+    "start": "18:40",
+    "end": "20:37",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "슬픈 열대",
+    "hall": "5관 (Laser)",
+    "start": "21:10",
+    "end": "23:07",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "헝거게임 50번째 추첨의 날",
+    "hall": "6관 (Laser)",
+    "start": "09:40",
+    "end": "12:28",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "인간 초거대 알고리즘-더 무비",
+    "hall": "6관 (Laser)",
+    "start": "13:00",
+    "end": "15:19",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "원스",
+    "hall": "6관 (Laser)",
+    "start": "15:40",
+    "end": "17:16",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "헝거게임 50번째 추첨의 날",
+    "hall": "6관 (Laser)",
+    "start": "17:35",
+    "end": "20:23",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "인간 초거대 알고리즘-더 무비",
+    "hall": "6관 (Laser)",
+    "start": "20:40",
+    "end": "22:59",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "옆에서 숨만 쉬어도 좋아",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "09:50",
+    "end": "11:33",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "포킴스-네 남자의 이야기",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "11:55",
+    "end": "14:07",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "호루몽",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "14:35",
+    "end": "16:25",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "레이오버 호텔",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "16:45",
+    "end": "18:37",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "수능 창시자",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "18:55",
+    "end": "20:23",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "낮과 밤은 서로에게",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "20:45",
+    "end": "22:15",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "아름다운 초저녁달",
+    "hall": "8관 (Laser)",
+    "start": "10:20",
+    "end": "12:29",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폴2-데드포인트",
+    "hall": "8관 (Laser)",
+    "start": "12:50",
+    "end": "14:38",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "극장판 진격의 거인-자유의 날개(자막)",
+    "hall": "8관 (Laser)",
+    "start": "14:55",
+    "end": "17:06",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "폴2-데드포인트",
+    "hall": "8관 (Laser)",
+    "start": "17:25",
+    "end": "19:13",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "더 랍스터",
+    "hall": "8관 (Laser)",
+    "start": "19:35",
+    "end": "21:43",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "극장판 진격의 거인-자유의 날개(자막)",
+    "hall": "8관 (Laser)",
+    "start": "22:00",
+    "end": "24:11",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "9관 (Laser)",
+    "start": "10:00",
+    "end": "11:59",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "9관 (Laser)",
+    "start": "12:20",
+    "end": "14:19",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "9관 (Laser)",
+    "start": "14:40",
+    "end": "16:39",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "9관 (Laser)",
+    "start": "17:00",
+    "end": "18:59",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "9관 (Laser)",
+    "start": "19:20",
+    "end": "21:19",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "9관 (Laser)",
+    "start": "21:40",
+    "end": "23:39",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "극장판 치이카와-인어 섬의 비밀(더빙)",
+    "hall": "10관 (Laser)",
+    "start": "11:00",
+    "end": "12:49",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "미트 페어런츠 4",
+    "hall": "10관 (Laser)",
+    "start": "13:10",
+    "end": "15:05",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "극장판 치이카와-인어 섬의 비밀(자막)",
+    "hall": "10관 (Laser)",
+    "start": "15:25",
+    "end": "17:14",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "미트 페어런츠 4",
+    "hall": "10관 (Laser)",
+    "start": "17:40",
+    "end": "19:35",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "극장판 치이카와-인어 섬의 비밀(자막)",
+    "hall": "10관 (Laser)",
+    "start": "20:00",
+    "end": "21:49",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "미트 페어런츠 4",
+    "hall": "10관 (Laser)",
+    "start": "22:10",
+    "end": "24:05",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "임영웅│아임 히어로 더 스타디움 2",
+    "hall": "11관 (Laser)",
+    "start": "10:30",
+    "end": "13:04",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "헥스-마녀왕국(더빙)",
+    "hall": "11관 (Laser)",
+    "start": "13:30",
+    "end": "15:29",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "헥스-마녀왕국(더빙)",
+    "hall": "11관 (Laser)",
+    "start": "15:50",
+    "end": "17:49",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "완벽한 집",
+    "hall": "11관 (Laser)",
+    "start": "18:10",
+    "end": "19:55",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "눈 내리는 여름, 너에게",
+    "hall": "11관 (Laser)",
+    "start": "20:15",
+    "end": "21:59",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 소풍",
+    "movie": "완벽한 집",
+    "hall": "11관 (Laser)",
+    "start": "22:20",
+    "end": "24:05",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "극장판 진격의 거인-자유의 날개(자막, 4DX 2D)",
+    "hall": "4DX관",
+    "start": "09:40",
+    "end": "11:51",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "명탐정 코난-하이웨이의 타천사(자막, 4DX 2D 익스트림)",
+    "hall": "4DX관",
+    "start": "12:10",
+    "end": "14:09",
+    "rating": "12세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "극장판 진격의 거인-자유의 날개(자막, 4DX 2D)",
+    "hall": "4DX관",
+    "start": "14:30",
+    "end": "16:41",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "명탐정 코난-하이웨이의 타천사(더빙, 4DX 2D 익스트림)",
+    "hall": "4DX관",
+    "start": "17:00",
+    "end": "18:59",
+    "rating": "12세이상관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "극장판 진격의 거인-자유의 날개(자막, 4DX 2D)",
+    "hall": "4DX관",
+    "start": "19:30",
+    "end": "21:41",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "극장판 진격의 거인-자유의 날개(자막, 4DX 2D)",
+    "hall": "4DX관",
+    "start": "22:00",
+    "end": "24:11",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "씨네앤포레 (Laser)",
+    "start": "11:30",
+    "end": "13:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "씨네앤포레 (Laser)",
+    "start": "13:30",
+    "end": "15:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "씨네앤포레 (Laser)",
+    "start": "15:40",
+    "end": "17:19",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "씨네앤포레 (Laser)",
+    "start": "17:50",
+    "end": "19:29",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "씨네앤포레 (Laser)",
+    "start": "20:00",
+    "end": "21:39",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "씨네앤포레 (Laser)",
+    "start": "22:00",
+    "end": "23:39",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "슬픈 열대",
+    "hall": "3관 (Laser)",
+    "start": "10:00",
+    "end": "11:57",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "극장판 진격의 거인-자유의 날개(자막)",
+    "hall": "3관 (Laser)",
+    "start": "12:20",
+    "end": "14:31",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "미트 페어런츠 4",
+    "hall": "3관 (Laser)",
+    "start": "15:00",
+    "end": "16:55",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "극장판 진격의 거인-자유의 날개(자막)",
+    "hall": "3관 (Laser)",
+    "start": "17:20",
+    "end": "19:31",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "미트 페어런츠 4",
+    "hall": "3관 (Laser)",
+    "start": "20:00",
+    "end": "21:55",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "슬픈 열대",
+    "hall": "4관 (Laser)",
+    "start": "12:10",
+    "end": "14:07",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "슬픈 열대",
+    "hall": "4관 (Laser)",
+    "start": "14:30",
+    "end": "16:27",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "슬픈 열대",
+    "hall": "4관 (Laser)",
+    "start": "16:50",
+    "end": "18:47",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "슬픈 열대",
+    "hall": "4관 (Laser)",
+    "start": "19:10",
+    "end": "21:07",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "슬픈 열대",
+    "hall": "4관 (Laser)",
+    "start": "21:30",
+    "end": "23:27",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "5관 (Laser)",
+    "start": "12:30",
+    "end": "14:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "5관 (Laser)",
+    "start": "14:40",
+    "end": "16:19",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "5관 (Laser)",
+    "start": "16:50",
+    "end": "18:29",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "5관 (Laser)",
+    "start": "19:00",
+    "end": "20:39",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "폭설",
+    "hall": "5관 (Laser)",
+    "start": "21:00",
+    "end": "22:39",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "6관 (Laser)",
+    "start": "09:30",
+    "end": "11:29",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "헥스-마녀왕국(더빙)",
+    "hall": "6관 (Laser)",
+    "start": "11:50",
+    "end": "13:49",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "6관 (Laser)",
+    "start": "14:10",
+    "end": "16:09",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "6관 (Laser)",
+    "start": "16:30",
+    "end": "18:29",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "6관 (Laser)",
+    "start": "18:50",
+    "end": "20:49",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "6관 (Laser)",
+    "start": "21:10",
+    "end": "23:09",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "극장판 치이카와-인어 섬의 비밀(자막)",
+    "hall": "7관 (컴포트석,Laser)",
+    "start": "09:30",
+    "end": "11:19",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "극장판 치이카와-인어 섬의 비밀(더빙)",
+    "hall": "7관 (컴포트석,Laser)",
+    "start": "11:40",
+    "end": "13:29",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "극장판 치이카와-인어 섬의 비밀(자막)",
+    "hall": "7관 (컴포트석,Laser)",
+    "start": "13:50",
+    "end": "15:39",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "폴2-데드포인트",
+    "hall": "7관 (컴포트석,Laser)",
+    "start": "16:00",
+    "end": "17:48",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "극장판 치이카와-인어 섬의 비밀(자막)",
+    "hall": "7관 (컴포트석,Laser)",
+    "start": "18:10",
+    "end": "19:59",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "폴2-데드포인트",
+    "hall": "7관 (컴포트석,Laser)",
+    "start": "20:20",
+    "end": "22:08",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(SCREENX 2D)",
+    "hall": "8관[SCREENX] (리클라이너,Laser)",
+    "start": "10:00",
+    "end": "12:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(SCREENX 2D)",
+    "hall": "8관[SCREENX] (리클라이너,Laser)",
+    "start": "13:00",
+    "end": "15:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(SCREENX 2D)",
+    "hall": "8관[SCREENX] (리클라이너,Laser)",
+    "start": "16:00",
+    "end": "18:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "명탐정 코난-하이웨이의 타천사(자막, SCREENX 2D)",
+    "hall": "8관[SCREENX] (리클라이너,Laser)",
+    "start": "19:10",
+    "end": "21:09",
+    "rating": "12세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 부천",
+    "movie": "명탐정 코난-하이웨이의 타천사(자막, SCREENX 2D)",
+    "hall": "8관[SCREENX] (리클라이너,Laser)",
+    "start": "21:40",
+    "end": "23:39",
+    "rating": "12세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "09:25",
+    "end": "11:04",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "11:20",
+    "end": "13:17",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "13:35",
+    "end": "15:32",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "15:50",
+    "end": "17:47",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "18:05",
+    "end": "20:02",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "20:20",
+    "end": "22:17",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "10:30",
+    "end": "12:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "12:25",
+    "end": "14:04",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "14:20",
+    "end": "15:59",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "16:15",
+    "end": "17:54",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "18:10",
+    "end": "19:49",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "20:05",
+    "end": "21:44",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "미트 페어런츠 4",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "09:20",
+    "end": "11:15",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "폴2-데드포인트",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "11:30",
+    "end": "13:18",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "13:35",
+    "end": "15:34",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "헥스-마녀왕국(더빙)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "15:50",
+    "end": "17:49",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "18:05",
+    "end": "20:04",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "20:20",
+    "end": "22:19",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "헝거게임 50번째 추첨의 날",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "09:35",
+    "end": "12:23",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "극장판 치이카와-인어 섬의 비밀(더빙)",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "12:40",
+    "end": "14:29",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "헝거게임 50번째 추첨의 날",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "14:45",
+    "end": "17:33",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "완벽한 집",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "17:50",
+    "end": "19:35",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "극장판 진격의 거인-자유의 날개(자막)",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "19:50",
+    "end": "22:01",
+    "rating": "15세이상관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "09:35",
+    "end": "11:32",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "미트 페어런츠 4",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "11:50",
+    "end": "13:45",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "오디세이",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "14:00",
+    "end": "17:02",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "명탐정 코난-30호 살인 사건(더빙)",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "17:20",
+    "end": "19:03",
+    "rating": "12세이상관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "CGV 광명역",
+    "movie": "헝거게임 50번째 추첨의 날",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "19:20",
+    "end": "22:08",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "듄-파트 2 특별판(막차 탑승 기회, IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "09:00",
+    "end": "12:05",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "12:25",
+    "end": "14:59",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "듄-파트 2 특별판(막차 탑승 기회, IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "15:20",
+    "end": "18:25",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "듄-파트 2 특별판(막차 탑승 기회, IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "18:45",
+    "end": "21:50",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "듄-파트 2 특별판(막차 탑승 기회, IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "22:10",
+    "end": "25:15",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "인사이드 르윈",
+    "hall": "2관 (Laser)",
+    "start": "09:50",
+    "end": "11:45",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "베헤모스!",
+    "hall": "2관 (Laser)",
+    "start": "12:10",
+    "end": "14:27",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "내일의 민재",
+    "hall": "2관 (Laser)",
+    "start": "14:50",
+    "end": "16:39",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "베헤모스!",
+    "hall": "2관 (Laser)",
+    "start": "17:00",
+    "end": "19:17",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "내일의 민재",
+    "hall": "2관 (Laser)",
+    "start": "19:40",
+    "end": "21:29",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "베헤모스!",
+    "hall": "2관 (Laser)",
+    "start": "21:50",
+    "end": "24:07",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "인간 초거대 알고리즘-더 무비",
+    "hall": "6관 (Laser)",
+    "start": "13:00",
+    "end": "15:19",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "미치광이 피에로(나만 좋아 이 영화 EP.1)",
+    "hall": "6관 (Laser)",
+    "start": "15:40",
+    "end": "17:41",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "박쥐(나만 좋아 이 영화 EP.1)",
+    "hall": "6관 (Laser)",
+    "start": "18:00",
+    "end": "20:23",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "인간 초거대 알고리즘-더 무비",
+    "hall": "6관 (Laser)",
+    "start": "20:40",
+    "end": "22:59",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "호루몽",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "09:40",
+    "end": "11:30",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "패러렐 테일즈-데칼로그",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "11:50",
+    "end": "14:21",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "인사이드 르윈",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "14:40",
+    "end": "16:35",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "완벽한 초대",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "16:55",
+    "end": "18:52",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "와일드 호스 나인",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "19:10",
+    "end": "21:16",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "인사이드 르윈",
+    "hall": "7관[CGV아트하우스] (Laser)",
+    "start": "21:40",
+    "end": "23:35",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "러브 와이파이 궁",
+    "hall": "8관 (Laser)",
+    "start": "10:20",
+    "end": "12:19",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "러브 와이파이 궁",
+    "hall": "8관 (Laser)",
+    "start": "12:40",
+    "end": "14:39",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "러브 와이파이 궁",
+    "hall": "8관 (Laser)",
+    "start": "15:00",
+    "end": "16:59",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "러브 와이파이 궁",
+    "hall": "8관 (Laser)",
+    "start": "17:20",
+    "end": "19:19",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "러브 와이파이 궁",
+    "hall": "8관 (Laser)",
+    "start": "19:50",
+    "end": "21:49",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 소풍",
+    "movie": "러브 와이파이 궁",
+    "hall": "8관 (Laser)",
+    "start": "22:10",
+    "end": "24:09",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 부천",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(SCREENX 2D)",
+    "hall": "8관[SCREENX] (리클라이너,Laser)",
+    "start": "10:00",
+    "end": "12:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 부천",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(SCREENX 2D)",
+    "hall": "8관[SCREENX] (리클라이너,Laser)",
+    "start": "13:00",
+    "end": "15:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 부천",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(SCREENX 2D)",
+    "hall": "8관[SCREENX] (리클라이너,Laser)",
+    "start": "16:00",
+    "end": "18:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 부천",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(SCREENX 2D)",
+    "hall": "8관[SCREENX] (리클라이너,Laser)",
+    "start": "19:00",
+    "end": "21:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "10:30",
+    "end": "12:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "12:25",
+    "end": "14:04",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "14:20",
+    "end": "15:59",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "16:15",
+    "end": "17:54",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "18:10",
+    "end": "19:49",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "20:05",
+    "end": "21:44",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "09:20",
+    "end": "11:17",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "인사이드 르윈",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "11:35",
+    "end": "13:30",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "13:45",
+    "end": "15:42",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "16:00",
+    "end": "17:57",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "18:15",
+    "end": "20:12",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "20:30",
+    "end": "22:27",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "09:20",
+    "end": "10:59",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "11:15",
+    "end": "13:14",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "극장판 치이카와-인어 섬의 비밀(더빙)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "13:30",
+    "end": "15:19",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "헥스-마녀왕국(더빙)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "15:35",
+    "end": "17:34",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "17:50",
+    "end": "19:49",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "레이 건",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "20:05",
+    "end": "22:15",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "헝거게임 50번째 추첨의 날",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "09:30",
+    "end": "12:18",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "완벽한 초대",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "12:35",
+    "end": "14:32",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "오디세이",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "14:50",
+    "end": "17:52",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "러브 와이파이 궁",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "18:10",
+    "end": "20:09",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "인사이드 르윈",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "20:25",
+    "end": "22:20",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "러브 와이파이 궁",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "09:45",
+    "end": "11:44",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "베헤모스!",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "12:00",
+    "end": "14:17",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "헝거게임 50번째 추첨의 날",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "14:35",
+    "end": "17:23",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "명탐정 코난-30호 살인 사건(더빙)",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "17:40",
+    "end": "19:23",
+    "rating": "12세이상관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "CGV 광명역",
+    "movie": "헝거게임 50번째 추첨의 날",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "19:40",
+    "end": "22:28",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "듄-파트 2 특별판(막차 탑승 기회, IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "09:00",
+    "end": "12:05",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "임영웅│아임 히어로 더 스타디움 2(IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "12:25",
+    "end": "14:59",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "듄-파트 2 특별판(막차 탑승 기회, IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "15:20",
+    "end": "18:25",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "듄-파트 2 특별판(막차 탑승 기회, IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "18:45",
+    "end": "21:50",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "듄-파트 2 특별판(막차 탑승 기회, IMAX 2D)",
+    "hall": "IMAX관",
+    "start": "22:10",
+    "end": "25:15",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(더빙)",
+    "hall": "4관 (Laser)",
+    "start": "09:00",
+    "end": "10:51",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(자막)",
+    "hall": "4관 (Laser)",
+    "start": "11:15",
+    "end": "13:06",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(더빙)",
+    "hall": "4관 (Laser)",
+    "start": "13:30",
+    "end": "15:21",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(더빙)",
+    "hall": "4관 (Laser)",
+    "start": "15:45",
+    "end": "17:36",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(더빙)",
+    "hall": "4관 (Laser)",
+    "start": "18:00",
+    "end": "19:51",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(더빙)",
+    "hall": "4관 (Laser)",
+    "start": "20:15",
+    "end": "22:06",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(자막)",
+    "hall": "4관 (Laser)",
+    "start": "22:30",
+    "end": "24:21",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "인간 초거대 알고리즘-더 무비",
+    "hall": "6관 (Laser)",
+    "start": "13:30",
+    "end": "15:49",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "토니 에드만(나만 좋아 이 영화 EP.1)",
+    "hall": "6관 (Laser)",
+    "start": "16:10",
+    "end": "19:02",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "인간 초거대 알고리즘-더 무비",
+    "hall": "6관 (Laser)",
+    "start": "19:30",
+    "end": "21:49",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 소풍",
+    "movie": "박쥐(나만 좋아 이 영화 EP.1)",
+    "hall": "6관 (Laser)",
+    "start": "22:10",
+    "end": "24:33",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 부천",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(더빙)",
+    "hall": "6관 (Laser)",
+    "start": "09:30",
+    "end": "11:21",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 부천",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(더빙)",
+    "hall": "6관 (Laser)",
+    "start": "11:40",
+    "end": "13:31",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 부천",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(더빙)",
+    "hall": "6관 (Laser)",
+    "start": "13:50",
+    "end": "15:41",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 부천",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(자막)",
+    "hall": "6관 (Laser)",
+    "start": "16:00",
+    "end": "17:51",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 부천",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(더빙)",
+    "hall": "6관 (Laser)",
+    "start": "18:10",
+    "end": "20:01",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 부천",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(자막)",
+    "hall": "6관 (Laser)",
+    "start": "20:20",
+    "end": "22:11",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 부천",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(더빙)",
+    "hall": "6관 (Laser)",
+    "start": "22:30",
+    "end": "24:21",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "10:30",
+    "end": "12:27",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "12:45",
+    "end": "14:24",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "14:40",
+    "end": "16:19",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "16:35",
+    "end": "18:14",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "18:30",
+    "end": "20:09",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "1관 (리클라이너,Laser)",
+    "start": "20:25",
+    "end": "22:04",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "폭설",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "09:25",
+    "end": "11:04",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "13:20",
+    "end": "15:17",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "헥스-마녀왕국(더빙)",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "15:35",
+    "end": "17:34",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "17:50",
+    "end": "19:47",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "슬픈 열대",
+    "hall": "2관 (리클라이너,Laser)",
+    "start": "20:05",
+    "end": "22:02",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(자막)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "09:35",
+    "end": "11:26",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "헥스-마녀왕국(자막)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "11:45",
+    "end": "13:44",
+    "rating": "전체관람가",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(더빙)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "14:00",
+    "end": "15:51",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(더빙)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "16:10",
+    "end": "18:01",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(더빙)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "18:20",
+    "end": "20:11",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "극장판 짱구는 못말려-기기괴괴! 나의 요괴 바캉스(더빙)",
+    "hall": "3관 (리클라이너,Laser)",
+    "start": "20:30",
+    "end": "22:21",
+    "rating": "전체관람가",
+    "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "러브 와이파이 궁",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "09:50",
+    "end": "11:49",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "베헤모스!",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "12:05",
+    "end": "14:22",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "오디세이",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "14:40",
+    "end": "17:42",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "인사이드 르윈",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "18:00",
+    "end": "19:55",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "레이 건",
+    "hall": "4관 (리클라이너,Laser)",
+    "start": "20:10",
+    "end": "22:20",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "인사이드 르윈",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "10:00",
+    "end": "11:55",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "완벽한 초대",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "12:10",
+    "end": "14:07",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "헝거게임 50번째 추첨의 날",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "14:25",
+    "end": "17:13",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "러브 와이파이 궁",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "17:30",
+    "end": "19:29",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "CGV 광명역",
+    "movie": "헝거게임 50번째 추첨의 날",
+    "hall": "5관 (리클라이너,Laser)",
+    "start": "19:45",
+    "end": "22:33",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-04",
+    "theater": "CGV 소풍",
+    "movie": "인간 초거대 알고리즘-더 무비",
+    "hall": "6관 (Laser)",
+    "start": "13:30",
+    "end": "15:49",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-04",
+    "theater": "CGV 소풍",
+    "movie": "토니 에드만(나만 좋아 이 영화 EP.1)",
+    "hall": "6관 (Laser)",
+    "start": "16:10",
+    "end": "19:02",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-04",
+    "theater": "CGV 소풍",
+    "movie": "인간 초거대 알고리즘-더 무비",
+    "hall": "6관 (Laser)",
+    "start": "19:30",
+    "end": "21:49",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-04",
+    "theater": "CGV 소풍",
+    "movie": "미치광이 피에로(나만 좋아 이 영화 EP.1)",
+    "hall": "6관 (Laser)",
+    "start": "22:10",
+    "end": "24:11",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-05",
+    "theater": "CGV 소풍",
+    "movie": "아기상어 크리스마스 스페셜-산타 선발 대회",
+    "hall": "2관 (Laser)",
+    "start": "10:10",
+    "end": "11:10",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-05",
+    "theater": "CGV 소풍",
+    "movie": "아기상어 크리스마스 스페셜-산타 선발 대회",
+    "hall": "2관 (Laser)",
+    "start": "11:30",
+    "end": "12:30",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-05",
+    "theater": "CGV 소풍",
+    "movie": "인간 초거대 알고리즘-더 무비",
+    "hall": "6관 (Laser)",
+    "start": "13:10",
+    "end": "15:29",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-05",
+    "theater": "CGV 소풍",
+    "movie": "미치광이 피에로(나만 좋아 이 영화 EP.1)",
+    "hall": "6관 (Laser)",
+    "start": "15:50",
+    "end": "17:51",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-05",
+    "theater": "CGV 소풍",
+    "movie": "박쥐(나만 좋아 이 영화 EP.1)",
+    "hall": "6관 (Laser)",
+    "start": "18:15",
+    "end": "20:38",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-05",
+    "theater": "CGV 소풍",
+    "movie": "인간 초거대 알고리즘-더 무비",
+    "hall": "6관 (Laser)",
+    "start": "21:00",
+    "end": "23:19",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-05",
+    "theater": "CGV 부천",
+    "movie": "(싱어롱 상영회) 임영웅│아임 히어로 더 스타디움 2(SCREENX 2D)",
+    "hall": "8관[SCREENX] (리클라이너,Laser)",
+    "start": "13:00",
+    "end": "15:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-06",
+    "theater": "CGV 소풍",
+    "movie": "인간 초거대 알고리즘-더 무비",
+    "hall": "6관 (Laser)",
+    "start": "13:20",
+    "end": "15:39",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-06",
+    "theater": "CGV 소풍",
+    "movie": "토니 에드만(나만 좋아 이 영화 EP.1)",
+    "hall": "6관 (Laser)",
+    "start": "16:00",
+    "end": "18:52",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-06",
+    "theater": "CGV 소풍",
+    "movie": "인간 초거대 알고리즘-더 무비",
+    "hall": "6관 (Laser)",
+    "start": "19:15",
+    "end": "21:34",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-06",
+    "theater": "CGV 소풍",
+    "movie": "박쥐(나만 좋아 이 영화 EP.1)",
+    "hall": "6관 (Laser)",
+    "start": "22:00",
+    "end": "24:23",
+    "rating": "청소년관람불가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-06",
+    "theater": "CGV 부천",
+    "movie": "(싱어롱 상영회) 임영웅│아임 히어로 더 스타디움 2(SCREENX 2D)",
+    "hall": "8관[SCREENX] (리클라이너,Laser)",
+    "start": "13:00",
+    "end": "15:34",
+    "rating": "전체관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-11-30",
     "theater": "롯데시네마 광명아울렛",
     "movie": "폭설",
     "hall": "3관",
@@ -78,16 +3478,6 @@
     "end": "21:52",
     "rating": "15세이상관람가",
     "version": ""
-  },
-  {
-    "date": "2026-11-30",
-    "theater": "롯데시네마 광명아울렛",
-    "movie": "헥스: 마녀왕국",
-    "hall": "1관",
-    "start": "13:20",
-    "end": "15:20",
-    "rating": "전체",
-    "version": "자막"
   },
   {
     "date": "2026-11-30",
@@ -183,16 +3573,6 @@
     "date": "2026-11-30",
     "theater": "롯데시네마 광명아울렛",
     "movie": "미트 페어런츠 4",
-    "hall": "5관",
-    "start": "13:30",
-    "end": "15:25",
-    "rating": "12세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-11-30",
-    "theater": "롯데시네마 광명아울렛",
-    "movie": "미트 페어런츠 4",
     "hall": "7관",
     "start": "17:40",
     "end": "19:35",
@@ -217,16 +3597,6 @@
     "start": "16:05",
     "end": "17:50",
     "rating": "15세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-11-30",
-    "theater": "롯데시네마 광명아울렛",
-    "movie": "눈 내리는 여름, 너에게",
-    "hall": "4관",
-    "start": "13:50",
-    "end": "15:34",
-    "rating": "12세이상관람가",
     "version": ""
   },
   {
@@ -334,16 +3704,6 @@
     "theater": "롯데시네마 부천(신중동역)",
     "movie": "이터널 선샤인",
     "hall": "2관",
-    "start": "13:40",
-    "end": "15:37",
-    "rating": "15세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-11-30",
-    "theater": "롯데시네마 부천(신중동역)",
-    "movie": "이터널 선샤인",
-    "hall": "2관",
     "start": "18:15",
     "end": "20:12",
     "rating": "15세이상관람가",
@@ -378,16 +3738,6 @@
     "end": "22:10",
     "rating": "전체",
     "version": "자막"
-  },
-  {
-    "date": "2026-11-30",
-    "theater": "롯데시네마 부천(신중동역)",
-    "movie": "슬픈 열대",
-    "hall": "4관",
-    "start": "13:20",
-    "end": "15:17",
-    "rating": "청불",
-    "version": ""
   },
   {
     "date": "2026-11-30",
@@ -498,16 +3848,6 @@
     "end": "16:18",
     "rating": "15세이상관람가",
     "version": ""
-  },
-  {
-    "date": "2026-11-30",
-    "theater": "롯데시네마 부천(신중동역)",
-    "movie": "펭구와 친구들: 얼음꽁꽁 어드벤처",
-    "hall": "3관",
-    "start": "13:30",
-    "end": "15:07",
-    "rating": "전체",
-    "version": "더빙"
   },
   {
     "date": "2026-11-30",
@@ -1202,22 +4542,22 @@
   {
     "date": "2026-12-01",
     "theater": "롯데시네마 부천(신중동역)",
-    "movie": "레위기",
-    "hall": "1관",
-    "start": "14:40",
-    "end": "16:18",
-    "rating": "15세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-12-01",
-    "theater": "롯데시네마 부천(신중동역)",
     "movie": "펭구와 친구들: 얼음꽁꽁 어드벤처",
     "hall": "3관",
     "start": "13:30",
     "end": "15:07",
     "rating": "전체",
     "version": "더빙"
+  },
+  {
+    "date": "2026-12-01",
+    "theater": "롯데시네마 부천(신중동역)",
+    "movie": "레위기",
+    "hall": "1관",
+    "start": "14:40",
+    "end": "16:18",
+    "rating": "15세이상관람가",
+    "version": ""
   },
   {
     "date": "2026-12-01",
@@ -1332,36 +4672,6 @@
   {
     "date": "2026-12-02",
     "theater": "롯데시네마 광명아울렛",
-    "movie": "극장판 치이카와: 인어 섬의 비밀",
-    "hall": "5관",
-    "start": "19:45",
-    "end": "21:34",
-    "rating": "전체",
-    "version": "자막"
-  },
-  {
-    "date": "2026-12-02",
-    "theater": "롯데시네마 광명아울렛",
-    "movie": "극장판 치이카와: 인어 섬의 비밀",
-    "hall": "6관",
-    "start": "14:40",
-    "end": "16:29",
-    "rating": "전체",
-    "version": "자막"
-  },
-  {
-    "date": "2026-12-02",
-    "theater": "롯데시네마 광명아울렛",
-    "movie": "극장판 치이카와: 인어 섬의 비밀",
-    "hall": "6관",
-    "start": "16:50",
-    "end": "18:39",
-    "rating": "전체",
-    "version": "더빙"
-  },
-  {
-    "date": "2026-12-02",
-    "theater": "롯데시네마 광명아울렛",
     "movie": "머지않아, 이별입니다",
     "hall": "4관",
     "start": "10:50",
@@ -1388,6 +4698,36 @@
     "end": "22:30",
     "rating": "12세이상관람가",
     "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "롯데시네마 광명아울렛",
+    "movie": "극장판 치이카와: 인어 섬의 비밀",
+    "hall": "5관",
+    "start": "19:45",
+    "end": "21:34",
+    "rating": "전체",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "롯데시네마 광명아울렛",
+    "movie": "극장판 치이카와: 인어 섬의 비밀",
+    "hall": "6관",
+    "start": "14:40",
+    "end": "16:29",
+    "rating": "전체",
+    "version": "자막"
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "롯데시네마 광명아울렛",
+    "movie": "극장판 치이카와: 인어 섬의 비밀",
+    "hall": "6관",
+    "start": "16:50",
+    "end": "18:39",
+    "rating": "전체",
+    "version": "더빙"
   },
   {
     "date": "2026-12-02",
@@ -1662,6 +5002,26 @@
   {
     "date": "2026-12-02",
     "theater": "롯데시네마 부천(신중동역)",
+    "movie": "머지않아, 이별입니다",
+    "hall": "2관",
+    "start": "13:20",
+    "end": "15:35",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "롯데시네마 부천(신중동역)",
+    "movie": "머지않아, 이별입니다",
+    "hall": "6관",
+    "start": "11:45",
+    "end": "14:00",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-02",
+    "theater": "롯데시네마 부천(신중동역)",
     "movie": "극장판 치이카와: 인어 섬의 비밀",
     "hall": "4관",
     "start": "11:20",
@@ -1698,26 +5058,6 @@
     "end": "18:59",
     "rating": "전체",
     "version": "자막"
-  },
-  {
-    "date": "2026-12-02",
-    "theater": "롯데시네마 부천(신중동역)",
-    "movie": "머지않아, 이별입니다",
-    "hall": "2관",
-    "start": "13:20",
-    "end": "15:35",
-    "rating": "12세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-12-02",
-    "theater": "롯데시네마 부천(신중동역)",
-    "movie": "머지않아, 이별입니다",
-    "hall": "6관",
-    "start": "11:45",
-    "end": "14:00",
-    "rating": "12세이상관람가",
-    "version": ""
   },
   {
     "date": "2026-12-02",
@@ -2032,6 +5372,26 @@
   {
     "date": "2026-12-03",
     "theater": "롯데시네마 광명아울렛",
+    "movie": "머지않아, 이별입니다",
+    "hall": "4관",
+    "start": "10:50",
+    "end": "13:05",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "롯데시네마 광명아울렛",
+    "movie": "머지않아, 이별입니다",
+    "hall": "4관",
+    "start": "15:40",
+    "end": "17:55",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "롯데시네마 광명아울렛",
     "movie": "극장판 치이카와: 인어 섬의 비밀",
     "hall": "2관",
     "start": "14:50",
@@ -2058,26 +5418,6 @@
     "end": "21:19",
     "rating": "전체",
     "version": "자막"
-  },
-  {
-    "date": "2026-12-03",
-    "theater": "롯데시네마 광명아울렛",
-    "movie": "머지않아, 이별입니다",
-    "hall": "4관",
-    "start": "10:50",
-    "end": "13:05",
-    "rating": "12세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-12-03",
-    "theater": "롯데시네마 광명아울렛",
-    "movie": "머지않아, 이별입니다",
-    "hall": "4관",
-    "start": "15:40",
-    "end": "17:55",
-    "rating": "12세이상관람가",
-    "version": ""
   },
   {
     "date": "2026-12-03",
@@ -2152,26 +5492,6 @@
   {
     "date": "2026-12-03",
     "theater": "롯데시네마 광명아울렛",
-    "movie": "극장판 마법소녀 마도카 마기카 ＜발푸르기스의 회천＞",
-    "hall": "2관",
-    "start": "12:25",
-    "end": "14:34",
-    "rating": "15세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-12-03",
-    "theater": "롯데시네마 광명아울렛",
-    "movie": "극장판 마법소녀 마도카 마기카 ＜발푸르기스의 회천＞",
-    "hall": "5관",
-    "start": "17:15",
-    "end": "19:24",
-    "rating": "15세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-12-03",
-    "theater": "롯데시네마 광명아울렛",
     "movie": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
     "hall": "2관",
     "start": "19:00",
@@ -2228,6 +5548,26 @@
     "end": "13:31",
     "rating": "전체",
     "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "롯데시네마 광명아울렛",
+    "movie": "극장판 마법소녀 마도카 마기카 ＜발푸르기스의 회천＞",
+    "hall": "2관",
+    "start": "12:25",
+    "end": "14:34",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "롯데시네마 광명아울렛",
+    "movie": "극장판 마법소녀 마도카 마기카 ＜발푸르기스의 회천＞",
+    "hall": "5관",
+    "start": "17:15",
+    "end": "19:24",
+    "rating": "15세이상관람가",
+    "version": ""
   },
   {
     "date": "2026-12-03",
@@ -2362,6 +5702,16 @@
   {
     "date": "2026-12-03",
     "theater": "롯데시네마 부천(신중동역)",
+    "movie": "머지않아, 이별입니다",
+    "hall": "2관",
+    "start": "14:00",
+    "end": "16:15",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "롯데시네마 부천(신중동역)",
     "movie": "극장판 치이카와: 인어 섬의 비밀",
     "hall": "4관",
     "start": "11:20",
@@ -2398,16 +5748,6 @@
     "end": "18:59",
     "rating": "전체",
     "version": "자막"
-  },
-  {
-    "date": "2026-12-03",
-    "theater": "롯데시네마 부천(신중동역)",
-    "movie": "머지않아, 이별입니다",
-    "hall": "2관",
-    "start": "14:00",
-    "end": "16:15",
-    "rating": "12세이상관람가",
-    "version": ""
   },
   {
     "date": "2026-12-03",
@@ -2512,16 +5852,6 @@
   {
     "date": "2026-12-03",
     "theater": "롯데시네마 부천(신중동역)",
-    "movie": "극장판 마법소녀 마도카 마기카 ＜발푸르기스의 회천＞",
-    "hall": "1관",
-    "start": "16:50",
-    "end": "18:59",
-    "rating": "15세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-12-03",
-    "theater": "롯데시네마 부천(신중동역)",
     "movie": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
     "hall": "2관",
     "start": "19:00",
@@ -2578,6 +5908,16 @@
     "end": "21:56",
     "rating": "전체",
     "version": "더빙"
+  },
+  {
+    "date": "2026-12-03",
+    "theater": "롯데시네마 부천(신중동역)",
+    "movie": "극장판 마법소녀 마도카 마기카 ＜발푸르기스의 회천＞",
+    "hall": "1관",
+    "start": "16:50",
+    "end": "18:59",
+    "rating": "15세이상관람가",
+    "version": ""
   },
   {
     "date": "2026-12-03",
@@ -2762,6 +6102,26 @@
   {
     "date": "2026-12-04",
     "theater": "롯데시네마 광명아울렛",
+    "movie": "머지않아, 이별입니다",
+    "hall": "4관",
+    "start": "10:50",
+    "end": "13:05",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-04",
+    "theater": "롯데시네마 광명아울렛",
+    "movie": "머지않아, 이별입니다",
+    "hall": "4관",
+    "start": "15:40",
+    "end": "17:55",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-04",
+    "theater": "롯데시네마 광명아울렛",
     "movie": "극장판 치이카와: 인어 섬의 비밀",
     "hall": "6관",
     "start": "14:40",
@@ -2798,26 +6158,6 @@
     "end": "23:29",
     "rating": "전체",
     "version": "자막"
-  },
-  {
-    "date": "2026-12-04",
-    "theater": "롯데시네마 광명아울렛",
-    "movie": "머지않아, 이별입니다",
-    "hall": "4관",
-    "start": "10:50",
-    "end": "13:05",
-    "rating": "12세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-12-04",
-    "theater": "롯데시네마 광명아울렛",
-    "movie": "머지않아, 이별입니다",
-    "hall": "4관",
-    "start": "15:40",
-    "end": "17:55",
-    "rating": "12세이상관람가",
-    "version": ""
   },
   {
     "date": "2026-12-04",
@@ -2912,26 +6252,6 @@
   {
     "date": "2026-12-04",
     "theater": "롯데시네마 광명아울렛",
-    "movie": "극장판 마법소녀 마도카 마기카 ＜발푸르기스의 회천＞",
-    "hall": "5관",
-    "start": "17:15",
-    "end": "19:24",
-    "rating": "15세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-12-04",
-    "theater": "롯데시네마 광명아울렛",
-    "movie": "극장판 마법소녀 마도카 마기카 ＜발푸르기스의 회천＞",
-    "hall": "6관",
-    "start": "12:10",
-    "end": "14:19",
-    "rating": "15세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-12-04",
-    "theater": "롯데시네마 광명아울렛",
     "movie": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
     "hall": "3관",
     "start": "10:40",
@@ -3008,6 +6328,26 @@
     "end": "23:01",
     "rating": "전체",
     "version": "자막"
+  },
+  {
+    "date": "2026-12-04",
+    "theater": "롯데시네마 광명아울렛",
+    "movie": "극장판 마법소녀 마도카 마기카 ＜발푸르기스의 회천＞",
+    "hall": "5관",
+    "start": "17:15",
+    "end": "19:24",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-04",
+    "theater": "롯데시네마 광명아울렛",
+    "movie": "극장판 마법소녀 마도카 마기카 ＜발푸르기스의 회천＞",
+    "hall": "6관",
+    "start": "12:10",
+    "end": "14:19",
+    "rating": "15세이상관람가",
+    "version": ""
   },
   {
     "date": "2026-12-04",
@@ -3162,6 +6502,16 @@
   {
     "date": "2026-12-04",
     "theater": "롯데시네마 부천(신중동역)",
+    "movie": "머지않아, 이별입니다",
+    "hall": "2관",
+    "start": "14:00",
+    "end": "16:15",
+    "rating": "12세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-04",
+    "theater": "롯데시네마 부천(신중동역)",
     "movie": "극장판 치이카와: 인어 섬의 비밀",
     "hall": "4관",
     "start": "11:20",
@@ -3198,16 +6548,6 @@
     "end": "18:59",
     "rating": "전체",
     "version": "자막"
-  },
-  {
-    "date": "2026-12-04",
-    "theater": "롯데시네마 부천(신중동역)",
-    "movie": "머지않아, 이별입니다",
-    "hall": "2관",
-    "start": "14:00",
-    "end": "16:15",
-    "rating": "12세이상관람가",
-    "version": ""
   },
   {
     "date": "2026-12-04",
@@ -3322,26 +6662,6 @@
   {
     "date": "2026-12-04",
     "theater": "롯데시네마 부천(신중동역)",
-    "movie": "극장판 마법소녀 마도카 마기카 ＜발푸르기스의 회천＞",
-    "hall": "1관",
-    "start": "11:50",
-    "end": "13:59",
-    "rating": "15세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-12-04",
-    "theater": "롯데시네마 부천(신중동역)",
-    "movie": "극장판 마법소녀 마도카 마기카 ＜발푸르기스의 회천＞",
-    "hall": "1관",
-    "start": "21:05",
-    "end": "23:14",
-    "rating": "15세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-12-04",
-    "theater": "롯데시네마 부천(신중동역)",
     "movie": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
     "hall": "2관",
     "start": "19:00",
@@ -3408,6 +6728,26 @@
     "end": "21:56",
     "rating": "전체",
     "version": "더빙"
+  },
+  {
+    "date": "2026-12-04",
+    "theater": "롯데시네마 부천(신중동역)",
+    "movie": "극장판 마법소녀 마도카 마기카 ＜발푸르기스의 회천＞",
+    "hall": "1관",
+    "start": "11:50",
+    "end": "13:59",
+    "rating": "15세이상관람가",
+    "version": ""
+  },
+  {
+    "date": "2026-12-04",
+    "theater": "롯데시네마 부천(신중동역)",
+    "movie": "극장판 마법소녀 마도카 마기카 ＜발푸르기스의 회천＞",
+    "hall": "1관",
+    "start": "21:05",
+    "end": "23:14",
+    "rating": "15세이상관람가",
+    "version": ""
   },
   {
     "date": "2026-12-04",
@@ -3954,16 +7294,6 @@
     "theater": "메가박스 광명AK플라자",
     "movie": "폭설",
     "hall": "컴포트 6관 [Laser]",
-    "start": "13:35",
-    "end": "15:13",
-    "rating": "15세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-11-30",
-    "theater": "메가박스 광명AK플라자",
-    "movie": "폭설",
-    "hall": "컴포트 6관 [Laser]",
     "start": "18:25",
     "end": "20:03",
     "rating": "15세이상관람가",
@@ -4002,30 +7332,10 @@
   {
     "date": "2026-11-30",
     "theater": "메가박스 광명AK플라자",
-    "movie": "극장판 치이카와: 인어 섬의 비밀",
-    "hall": "컴포트 2관 [Laser]",
-    "start": "13:30",
-    "end": "15:19",
-    "rating": "전체관람가",
-    "version": "자막"
-  },
-  {
-    "date": "2026-11-30",
-    "theater": "메가박스 광명AK플라자",
     "movie": "헝거게임 50번째 추첨의 날",
     "hall": "컴포트 1관 [Laser]",
     "start": "18:40",
     "end": "21:28",
-    "rating": "15세이상관람가",
-    "version": "자막"
-  },
-  {
-    "date": "2026-11-30",
-    "theater": "메가박스 광명AK플라자",
-    "movie": "헝거게임 50번째 추첨의 날",
-    "hall": "컴포트 5관 [Laser]",
-    "start": "13:45",
-    "end": "16:33",
     "rating": "15세이상관람가",
     "version": "자막"
   },
