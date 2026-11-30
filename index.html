@@ -81,7 +81,7 @@
     .movie-header {
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
+      align-items: center;
       gap: 12px;
       margin-bottom: 12px;
       border-bottom: 1px solid #f3f4f6;
@@ -93,8 +93,43 @@
       margin: 0;
     }
     .movie-meta {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    /* 관람등급 사각 컬러 아이콘 배지 */
+    .rating-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 30px;
+      height: 30px;
+      padding: 0 6px;
+      border-radius: 6px;
+      color: #ffffff;
       font-size: 13px;
-      color: #6b7280;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      line-height: 1;
+      user-select: none;
+    }
+    .rating-all {
+      background-color: #269C42; /* 전체관람가: 초록색 */
+      font-size: 12px;
+    }
+    .rating-12 {
+      background-color: #E9B300; /* 12세: 노란색 */
+    }
+    .rating-15 {
+      background-color: #DD741C; /* 15세: 주황색 */
+    }
+    .rating-19 {
+      background-color: #D92B2B; /* 19세(청불): 빨간색 */
+    }
+    .rating-etc {
+      background-color: #6b7280; /* 미정/기타: 회색 */
+      font-size: 11px;
+      font-weight: 700;
     }
     .showtimes {
       display: grid;
@@ -268,6 +303,25 @@
       return `<span class="badge ${cls}">${v}</span>`;
     }
 
+    function renderRatingBadge(rating) {
+      const r = (rating || "").trim();
+      if (!r) return "";
+
+      if (r.includes("전체") || r.toUpperCase() === "ALL") {
+        return `<span class="rating-badge rating-all" title="${r}">ALL</span>`;
+      }
+      if (r.includes("12")) {
+        return `<span class="rating-badge rating-12" title="${r}">12</span>`;
+      }
+      if (r.includes("15")) {
+        return `<span class="rating-badge rating-15" title="${r}">15</span>`;
+      }
+      if (r.includes("19") || r.includes("18") || r.includes("청불") || r.includes("청소년")) {
+        return `<span class="rating-badge rating-19" title="${r}">19</span>`;
+      }
+      return `<span class="rating-badge rating-etc" title="${r}">${r}</span>`;
+    }
+
     function render() {
       const listEl = document.getElementById("scheduleList");
       const dateVal = document.getElementById("dateFilter").value;
@@ -316,7 +370,7 @@
           <div class="movie-card">
             <div class="movie-header">
               <h2 class="movie-title">${group.movie}</h2>
-              <div class="movie-meta">${group.theater}${group.rating ? " · " + group.rating : ""}</div>
+              <div class="movie-meta">${renderRatingBadge(group.rating)}</div>
             </div>
             <div class="showtimes">${slotsHtml}</div>
           </div>
