@@ -22,9 +22,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: |
-          pip install requests playwright
-          playwright install chromium
+        run: pip install requests
       - name: Run schedule updater
         run: python update_all.py
 
