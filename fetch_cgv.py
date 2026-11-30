@@ -3,63 +3,72 @@ import json
 import time
 import requests
 
-CO_CD = "A420"
+URL = "https://cgv.co.kr/api/v1/booking/searchMovScnInfo"
 
-# 여기에 보고 싶은 CGV 지점들을 추가하세요 ("지점별칭": "siteNo")
 CGV_BRANCHES = {
     "CGV 소풍": "0143",
     "CGV 부천": "0015",
     "CGV 광명역": "0348",
-    # 예시: "CGV 부천": "XXXX",
-    # 예시: "CGV 인천": "XXXX",
 }
 
 HEADERS = {
-    "accept": "application/json",
-    "accept-language": "ko-KR",
-    "referer": "https://cgv.co.kr/cnm/movieBook/cinema",
-    "user-agent": (
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+    "Origin": "https://cgv.co.kr",
+    "Referer": "https://cgv.co.kr/cnm/cgvChart/showTime",
+    "Sec-Fetch-Dest": "empty",
+    "Sec-Fetch-Mode": "cors",
+    "Sec-Fetch-Site": "same-origin",
+    "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
     ),
 }
 
 
-def get_schedule_for_date(site_no: str, yyyymmdd: str):
-    url = "https://cgv.co.kr/api/v1/booking/searchMovScnInfo"
+def create_session() -> requests.Session:
+    session = requests.Session()
+    session.headers.update(HEADERS)
+    try:
+        session.get("https://cgv.co.kr/cnm/cgvChart/showTime", timeout=15)
+    except Exception:
+        pass
+    return session
+
+
+def fetch_cgv_day(session: requests.Session, site_no: str, yyyymmdd: str) -> dict:
     params = {
-        "coCd": CO_CD,
+        "coCd": "A420",
         "siteNo": site_no,
         "scnYmd": yyyymmdd,
         "rtctlScopCd": "08",
     }
-    res = requests.get(url, params=params, headers=HEADERS, timeout=15)
+    res = session.get(URL, params=params, timeout=15)
     res.raise_for_status()
     return res.json()
 
 
 def main():
     today = datetime.now()
-    # 구조: { "20261130": { "0143": { ...응답... }, ... } }
-    all_raw = {}
+    session = create_session()
+    results = {}
 
     for i in range(7):
         day_str = (today + timedelta(days=i)).strftime("%Y%m%d")
-        all_raw[day_str] = {}
-
+        results[day_str] = {}
         for branch_name, site_no in CGV_BRANCHES.items():
             print(f"[{day_str}] {branch_name}({site_no}) 수집 중...")
             try:
-                all_raw[day_str][site_no] = get_schedule_for_date(site_no, day_str)
+                results[day_str][site_no] = fetch_cgv_day(session, site_no, day_str)
             except Exception as e:
                 print(f"  오류 발생 ({branch_name}): {e}")
-                all_raw[day_str][site_no] = {"data": []}
-            time.sleep(0.4)
+                results[day_str][site_no] = {}
+            time.sleep(0.5)
 
     with open("cgv_schedule.json", "w", encoding="utf-8") as f:
-        json.dump(all_raw, f, ensure_ascii=False, indent=2)
+        json.dump(results, f, ensure_ascii=False, indent=2)
 
-    print("완료! cgv_schedule.json에 지점별 데이터가 저장되었습니다.")
+    print("완료! cgv_schedule.json 파일이 생성되었습니다.")
 
 
 if __name__ == "__main__":
