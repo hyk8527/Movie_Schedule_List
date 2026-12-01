@@ -265,7 +265,13 @@
 
     function setupDateFilter() {
       const dateSelect = document.getElementById("dateFilter");
-      const dates = [...new Set(allSchedules.map(item => item.date).filter(Boolean))].sort();
+      const prevSelected = dateSelect.value;
+
+      const theaterSchedules = selectedTheater
+        ? allSchedules.filter(item => item.theater === selectedTheater)
+        : allSchedules;
+
+      const dates = [...new Set(theaterSchedules.map(item => item.date).filter(Boolean))].sort();
       dateSelect.innerHTML = "";
 
       dates.forEach(d => {
@@ -281,10 +287,13 @@
       const exactMatch = dates.find(d => normalizeDateKey(d) === todayKey);
       const upcomingMatch = dates.find(d => normalizeDateKey(d) > todayKey);
 
-      dateSelect.value = exactMatch || upcomingMatch || dates[dates.length - 1];
+      if (prevSelected && dates.includes(prevSelected)) {
+        dateSelect.value = prevSelected;
+      } else {
+        dateSelect.value = exactMatch || upcomingMatch || dates[dates.length - 1];
+      }
     }
-
-    function setupTheaterTabs() {
+   function setupTheaterTabs() {
       const tabsEl = document.getElementById("theaterTabs");
       const theaters = [...new Set(allSchedules.map(item => item.theater).filter(Boolean))];
       selectedTheater = theaters[0] || "";
@@ -298,6 +307,7 @@
           selectedTheater = t;
           document.querySelectorAll(".theater-tab").forEach(el => el.classList.remove("active"));
           btn.classList.add("active");
+          setupDateFilter();
           render();
         };
         tabsEl.appendChild(btn);
