@@ -248,16 +248,40 @@
       }
     }
 
+   function normalizeDateKey(dateStr) {
+      return String(dateStr || "").replace(/[^0-9]/g, "");
+    }
+
+    function getTodayKey() {
+      const now = new Date();
+      const formatter = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Seoul",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit"
+      });
+      return formatter.format(now).replace(/[^0-9]/g, "");
+    }
+
     function setupDateFilter() {
       const dateSelect = document.getElementById("dateFilter");
       const dates = [...new Set(allSchedules.map(item => item.date).filter(Boolean))].sort();
       dateSelect.innerHTML = "";
+
       dates.forEach(d => {
         const opt = document.createElement("option");
         opt.value = d;
         opt.textContent = d;
         dateSelect.appendChild(opt);
       });
+
+      if (dates.length === 0) return;
+
+      const todayKey = getTodayKey();
+      const exactMatch = dates.find(d => normalizeDateKey(d) === todayKey);
+      const upcomingMatch = dates.find(d => normalizeDateKey(d) > todayKey);
+
+      dateSelect.value = exactMatch || upcomingMatch || dates[dates.length - 1];
     }
 
     function setupTheaterTabs() {
