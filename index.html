@@ -137,6 +137,16 @@
       font-weight: 700;
       margin: 0;
     }
+    .movie-title-link {
+      color: #111827;
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+    .movie-title-link:hover {
+      color: #2563eb;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
     .movie-meta {
       display: flex;
       align-items: center;
@@ -441,6 +451,20 @@
       return `<span class="rating-badge rating-etc" title="${r}">${r}</span>`;
     }
 
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function buildMovieSearchUrl(movieTitle) {
+      const cleanTitle = String(movieTitle || "").replace(/"/g, "").trim();
+      const query = `영화 "${cleanTitle}"`;
+      return `https://www.google.com/search?q=${encodeURIComponent(query)}`;
+    }
+
     function render() {
       const listEl = document.getElementById("scheduleList");
       const dateVal = document.getElementById("dateFilter").value;
@@ -485,10 +509,17 @@
           </div>
         `).join("");
 
+        const searchUrl = buildMovieSearchUrl(group.movie);
+        const safeMovieTitle = escapeHtml(group.movie);
+
         html += `
           <div class="movie-card">
             <div class="movie-header">
-              <h2 class="movie-title">${group.movie}</h2>
+              <h2 class="movie-title">
+                <a class="movie-title-link" href="${searchUrl}" target="_blank" rel="noopener noreferrer" title="Google에서 영화 &quot;${safeMovieTitle}&quot; 검색">
+                  ${safeMovieTitle}
+                </a>
+              </h2>
               <div class="movie-meta">${renderRatingBadge(group.rating)}</div>
             </div>
             <div class="showtimes">${slotsHtml}</div>
