@@ -219,6 +219,16 @@
   </div>
 
   <script>
+    const THEATER_ORDER = [
+      "CGV 소풍",
+      "CGV 부천",
+      "롯데시네마 부천(신중동역)",
+      "영화공간주안",
+      "CGV 광명역",
+      "롯데시네마 광명아울렛",
+      "메가박스 광명AK플라자"
+    ];
+
     let allSchedules = [];
     let selectedTheater = "";
 
@@ -248,7 +258,7 @@
       }
     }
 
-   function normalizeDateKey(dateStr) {
+    function normalizeDateKey(dateStr) {
       return String(dateStr || "").replace(/[^0-9]/g, "");
     }
 
@@ -293,9 +303,21 @@
         dateSelect.value = exactMatch || upcomingMatch || dates[dates.length - 1];
       }
     }
-   function setupTheaterTabs() {
+
+    function sortTheaters(theaters) {
+      const orderMap = new Map(THEATER_ORDER.map((name, idx) => [name, idx]));
+      return [...theaters].sort((a, b) => {
+        const idxA = orderMap.has(a) ? orderMap.get(a) : Number.MAX_SAFE_INTEGER;
+        const idxB = orderMap.has(b) ? orderMap.get(b) : Number.MAX_SAFE_INTEGER;
+        if (idxA !== idxB) return idxA - idxB;
+        return a.localeCompare(b, "ko");
+      });
+    }
+
+    function setupTheaterTabs() {
       const tabsEl = document.getElementById("theaterTabs");
-      const theaters = [...new Set(allSchedules.map(item => item.theater).filter(Boolean))];
+      const rawTheaters = [...new Set(allSchedules.map(item => item.theater).filter(Boolean))];
+      const theaters = sortTheaters(rawTheaters);
       selectedTheater = theaters[0] || "";
 
       tabsEl.innerHTML = "";
