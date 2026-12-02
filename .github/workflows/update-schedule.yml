@@ -23,6 +23,7 @@ jobs:
 
       - name: Install dependencies
         run: pip install requests
+
       - name: Run schedule updater
         run: python update_all.py
 
@@ -35,5 +36,6 @@ jobs:
             echo "변경된 내용이 없습니다."
           else
             git commit -m "chore: update movie schedules"
-            git push
+            git pull --rebase origin main
+            git push origin main
           fi
