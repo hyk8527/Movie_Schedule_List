@@ -2,8 +2,8 @@ name: Update Movie Schedules
 
 on:
   schedule:
-    # UTC 22:00 (화요일·토요일 밤) = 한국 시간(KST) 수요일·일요일 오전 7:00
-    - cron: "0 22 * * 2,6"
+    # UTC 22:00 (화·목·토요일 밤) = 한국 시간(KST) 수·금·일요일 오전 7:00
+    - cron: "0 22 * * 2,4,6"
   workflow_dispatch: {}
 
 permissions:
