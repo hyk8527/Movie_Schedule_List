@@ -38,26 +38,38 @@
     .header-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      align-items: center;
+      gap: 10px;
     }
-    .site-link {
+    .logo-link {
       display: inline-flex;
       align-items: center;
-      padding: 7px 12px;
-      border-radius: 8px;
-      border: 1px solid #374151;
-      background: #1f2937;
-      color: #f9fafb;
+      justify-content: center;
+      height: 38px;
+      min-width: 78px;
+      padding: 5px 10px;
+      border-radius: 9px;
+      background: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.18);
       text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-      white-space: nowrap;
-      transition: background 0.15s ease, border-color 0.15s ease;
+      color: #111827;
+      font-size: 12px;
+      font-weight: 700;
+      overflow: hidden;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
     }
-    .site-link:hover {
-      background: #2563eb;
-      border-color: #2563eb;
-      color: #fff;
+    .logo-link:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+      border-color: #60a5fa;
+    }
+    .logo-link img {
+      display: block;
+      max-height: 26px;
+      max-width: 92px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
     }
     .container {
       max-width: 1000px;
@@ -237,10 +249,18 @@
         <p>영화관을 탭으로 고르고, 날짜와 시간대를 선택해 상영시간표를 봅니다.</p>
       </div>
       <nav class="header-links" aria-label="영화관 홈페이지 바로가기">
-        <a class="site-link" href="https://cgv.co.kr/" target="_blank" rel="noopener noreferrer">CGV</a>
-        <a class="site-link" href="https://www.lottecinema.co.kr/NLCHS" target="_blank" rel="noopener noreferrer">롯데시네마</a>
-        <a class="site-link" href="https://www.megabox.co.kr/" target="_blank" rel="noopener noreferrer">메가박스</a>
-        <a class="site-link" href="https://moviee.co.kr/" target="_blank" rel="noopener noreferrer">moviee</a>
+        <a class="logo-link" href="https://cgv.co.kr/" target="_blank" rel="noopener noreferrer" aria-label="CGV 홈페이지" title="CGV 홈페이지">
+          <img src="./assets/logo-cgv.png" alt="CGV" onerror="this.replaceWith('CGV')" />
+        </a>
+        <a class="logo-link" href="https://www.lottecinema.co.kr/NLCHS" target="_blank" rel="noopener noreferrer" aria-label="롯데시네마 홈페이지" title="롯데시네마 홈페이지">
+          <img src="./assets/logo-lottecinema.png" alt="롯데시네마" onerror="this.replaceWith('롯데시네마')" />
+        </a>
+        <a class="logo-link" href="https://www.megabox.co.kr/" target="_blank" rel="noopener noreferrer" aria-label="메가박스 홈페이지" title="메가박스 홈페이지">
+          <img src="./assets/logo-megabox.png" alt="메가박스" onerror="this.replaceWith('메가박스')" />
+        </a>
+        <a class="logo-link" href="https://moviee.co.kr/" target="_blank" rel="noopener noreferrer" aria-label="moviee 홈페이지" title="moviee 홈페이지">
+          <img src="./assets/logo-moviee.png" alt="moviee" onerror="this.replaceWith('moviee')" />
+        </a>
       </nav>
     </div>
   </header>
