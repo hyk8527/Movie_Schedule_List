@@ -17,6 +17,15 @@
       color: #fff;
       padding: 18px 24px;
     }
+    .header-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
     header h1 {
       margin: 0 0 6px;
       font-size: 20px;
@@ -25,6 +34,30 @@
       margin: 0;
       font-size: 13px;
       color: #9ca3af;
+    }
+    .header-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .site-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid #374151;
+      background: #1f2937;
+      color: #f9fafb;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .site-link:hover {
+      background: #2563eb;
+      border-color: #2563eb;
+      color: #fff;
     }
     .container {
       max-width: 1000px;
@@ -198,8 +231,18 @@
 </head>
 <body>
   <header>
-    <h1>주로가는 영화관 상영시간표</h1>
-    <p>영화관을 탭으로 고르고, 날짜와 시간대를 선택해 상영시간표를 봅니다.</p>
+    <div class="header-inner">
+      <div>
+        <h1>주로가는 영화관 상영시간표</h1>
+        <p>영화관을 탭으로 고르고, 날짜와 시간대를 선택해 상영시간표를 봅니다.</p>
+      </div>
+      <nav class="header-links" aria-label="영화관 홈페이지 바로가기">
+        <a class="site-link" href="https://cgv.co.kr/" target="_blank" rel="noopener noreferrer">CGV</a>
+        <a class="site-link" href="https://www.lottecinema.co.kr/NLCHS" target="_blank" rel="noopener noreferrer">롯데시네마</a>
+        <a class="site-link" href="https://www.megabox.co.kr/" target="_blank" rel="noopener noreferrer">메가박스</a>
+        <a class="site-link" href="https://moviee.co.kr/" target="_blank" rel="noopener noreferrer">moviee</a>
+      </nav>
+    </div>
   </header>
 
   <div class="container">
