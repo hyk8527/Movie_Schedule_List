@@ -2,16 +2,6 @@
   {
     "date": "2026-12-04",
     "theater": "CGV 소풍",
-    "movie": "임영웅│아임 히어로 더 스타디움 2(IMAX 2D)",
-    "hall": "IMAX관",
-    "start": "09:00",
-    "end": "11:34",
-    "rating": "전체관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-12-04",
-    "theater": "CGV 소풍",
     "movie": "듄-파트 2 특별판(막차 탑승 기회, IMAX 2D)",
     "hall": "IMAX관",
     "start": "11:55",
@@ -466,16 +456,6 @@
     "hall": "8관 (Laser)",
     "start": "20:00",
     "end": "22:17",
-    "rating": "15세이상관람가",
-    "version": ""
-  },
-  {
-    "date": "2026-12-04",
-    "theater": "CGV 소풍",
-    "movie": "폭설",
-    "hall": "9관 (Laser)",
-    "start": "09:00",
-    "end": "10:39",
     "rating": "15세이상관람가",
     "version": ""
   },
