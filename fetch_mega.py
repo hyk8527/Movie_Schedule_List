@@ -7,6 +7,7 @@ URL = "https://www.megabox.co.kr/on/oh/ohc/Brch/schedulePage.do"
 
 MEGA_BRANCHES = {
     "광명AK플라자": "0029",
+    "부천스타필드시티": "4221",
 }
 
 HEADERS = {
